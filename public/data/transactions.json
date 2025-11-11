@@ -1,0 +1,19 @@
+[
+  { "customerId": "CUST-001", "transactionId": "T-1001", "amount": 120.0, "date": "2025-03-02" },
+  { "customerId": "CUST-001", "transactionId": "T-1002", "amount": 75.5, "date": "2025-02-14" },
+  { "customerId": "CUST-002", "transactionId": "T-1003", "amount": 45.0, "date": "2025-03-10" },
+  { "customerId": "CUST-002", "transactionId": "T-1004", "amount": 220, "date": "2025-01-22" },
+  { "customerId": "CUST-003", "transactionId": "T-1005", "amount": 130, "date": "2025-03-11" },
+  { "customerId": "CUST-004", "transactionId": "T-1006", "amount": 55, "date": "2025-02-03" },
+  { "customerId": "CUST-005", "transactionId": "T-1007", "amount": 99.99, "date": "2025-01-15" },
+  { "customerId": "CUST-006", "transactionId": "T-1008", "amount": 10, "date": "2025-03-05" },
+  { "customerId": "CUST-007", "transactionId": "T-1009", "amount": 250.75, "date": "2025-02-21" },
+  { "customerId": "CUST-008", "transactionId": "T-1010", "amount": 60, "date": "2025-01-30" },
+  { "customerId": "CUST-009", "transactionId": "T-1011", "amount": 150, "date": "2025-03-20" },
+  { "customerId": "CUST-010", "transactionId": "T-1012", "amount": 85.25, "date": "2025-02-12" },
+  { "customerId": "CUST-011", "transactionId": "T-1013", "amount": 40, "date": "2025-03-08" },
+  { "customerId": "CUST-012", "transactionId": "T-1014", "amount": 500, "date": "2025-01-05" },
+  { "customerId": "CUST-013", "transactionId": "T-1015", "amount": 66.6, "date": "2025-03-18" },
+  { "customerId": "CUST-014", "transactionId": "T-1016", "amount": 49.99, "date": "2025-02-28" },
+  { "customerId": "CUST-015", "transactionId": "T-1017", "amount": 110, "date": "2025-01-11" }
+]
